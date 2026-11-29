@@ -4,7 +4,7 @@ Fortnite data obtained from [fnapi.osirion.gg](https://fnapi.osirion.gg) & fortn
 
 ## 📊 Available Data
 
-### Season Passes (14 versions)
+### Season Passes (15 versions)
 > Each file contains all passes for that version (Battle Royale, LEGO, Festival, Rocket Racing, etc.)
 
 - [Version 40.20](season-passes/passes_40_20.json)
@@ -21,8 +21,9 @@ Fortnite data obtained from [fnapi.osirion.gg](https://fnapi.osirion.gg) & fortn
 - [Version 42.40](season-passes/passes_42_40.json)
 - [Version 43.00](season-passes/passes_43_00.json)
 - [Version 43.10](season-passes/passes_43_10.json)
+- [Version 43.11](season-passes/passes_43_11.json)
 
-### Quests (14 versions)
+### Quests (15 versions)
 - [Version 40.20](quests/quests_40_20.json)
 - [Version 40.30](quests/quests_40_30.json)
 - [Version 40.40](quests/quests_40_40.json)
@@ -37,8 +38,9 @@ Fortnite data obtained from [fnapi.osirion.gg](https://fnapi.osirion.gg) & fortn
 - [Version 42.40](quests/quests_42_40.json)
 - [Version 43.00](quests/quests_43_00.json)
 - [Version 43.10](quests/quests_43_10.json)
+- [Version 43.11](quests/quests_43_11.json)
 
-### Maps (14 versions)
+### Maps (15 versions)
 - [Version 40.20](maps/map_40_20.json)
 - [Version 40.30](maps/map_40_30.json)
 - [Version 40.40](maps/map_40_40.json)
@@ -53,6 +55,7 @@ Fortnite data obtained from [fnapi.osirion.gg](https://fnapi.osirion.gg) & fortn
 - [Version 42.40](maps/map_42_40.json)
 - [Version 43.00](maps/map_43_00.json)
 - [Version 43.10](maps/map_43_10.json)
+- [Version 43.11](maps/map_43_11.json)
 
 ### Fish (30 seasons, from Season 11)
 - [Season 11](fish/season_11.json)
@@ -304,7 +307,7 @@ Fortnite data obtained from [fnapi.osirion.gg](https://fnapi.osirion.gg) & fortn
 
 The data is automatically updated every week via GitHub Actions.
 
-**Last update:** 2026-11-22
+**Last update:** 2026-11-29
 
 ## 📝 Data Source
 
